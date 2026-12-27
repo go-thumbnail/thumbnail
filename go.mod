@@ -4,7 +4,7 @@ go 1.27.1
 
 require (
 	github.com/adrg/xdg v0.5.3
-	github.com/go-gfx/gfx v0.45.2
+	github.com/go-gfx/gfx v0.46.0
 	github.com/go-images/images v0.5.0
 	golang.org/x/image v0.49.0
 )
